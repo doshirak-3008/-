@@ -1,0 +1,60 @@
+{%extends "base.html"%}
+{% block content %}
+
+
+<div class="content flex-grow-1">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand" href="index.html"><img src="/static/img/logo.png" alt="logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavAltMarkup"
+                    aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link" href="/index/">лобби</a>
+                    <a class="nav-link active" href="/blog/">о человеке</a>
+                    <a class="nav-link" href="/contacts/">Контакты</a>
+                    <a class="nav-link" href="/art/">прочее</a>
+                </div>
+            </div>
+        </nav>
+        <h1 class="text-dark pt-5 pb-5">тут советы и о себе :)</h1>
+        <div class="row pb-5">
+
+            <div class="col-lg-4 col-md-6 mb-3">
+                <div class="card blog-card mb-4">
+                    <img src="/static/img/yay.png" class="card-img-top" alt="photo">
+                    <div class="card-body blog-content">
+                        <h5 class="blog-heading pb-3">об авторе</h5>
+                        <p class="blog-text">именно в интернете меня зовут дошик или дикое яблоко. Я учусь рисовать разными стилями, и бывает круто выходит! я люблю многие цвета, в основно зеленый и светло синий. кстати я очень тупо шучу хехехехехехехехех</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-3">
+                <div class="card blog-card mb-4">
+                    <img src="/static/img/blog-photo-2.png" class="card-img-top" alt="photo">
+                    <div class="card-body blog-content">
+                        <h5 class="blog-heading pb-3">Как быть таким же отсталым</h5>
+                        <p class="blog-text">пейте вода и кушайте еда. на самом деле стать диким яблоком невозможно, им рождаются (но это не точно). короче просто живите и делайте что хотите! будте собой лелеле.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-3">
+                <div class="card blog-card mb-4">
+                    <img src="/static/img/blog-photo-3.png" class="card-img-top" alt="photo">
+                    <div class="card-body blog-content">
+                        <h5 class="blog-heading pb-3">просто пожелания</h5>
+                        <p class="blog-text">надеюсь у тебя в жизни будут хорошие люди и ты чего то добьешся. желаю чтобы у тебя было дело мечты и чтобы ты умел то что хочешь. </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}

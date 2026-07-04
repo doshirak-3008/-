@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="content flex-grow-1">
+    <div class="top">
+        <div class="container d-flex flex-column h-100">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="navbar-brand" href="index.html"><img src="/static/img/logo_2_0.png" alt="logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavAltMarkup"
+                        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+                    <div class="navbar-nav">
+                        <a class="nav-link active" href="/index/">Лобби</a>
+                        <a class="nav-link" href="/blog/">о человеке</a>
+                        <a class="nav-link" href="/contacts/">Контакты</a>
+                        <a class="nav-link" href="/art/">прочее</a>
+                    </div>
+                </div>
+            </nav>
+            <div class="d-flex flex-column justify-content-center flex-grow-1">
+                <h1>здравствуй человечество!</h1>
+                <p class="top__text">сейчас ты находишся на этом сайте</p>
+            </div>
+        </div>
+    </div>
+    <div class="about" id="about">
+        <div class="container">
+            <div class="row about d-flex justify-content-center align-items-center">
+                <div class="col-md-4 d-flex justify-content-center align-items-center">
+                    <img class="w-75" src="/static/img/glupy.png" alt="my photo">
+                </div>
+                <div class="col-md-5">
+                    <h2 class="heading">Еще раз привет!</h2>
+                    <p class="text">Я начинающий художник (нет) и это мой первый сайт. я рисую комикс,арты,анимации и тд! <br>
+                        если вы сюда зашли,то возможно вы меня знаете.если нет то хз откуда вы тут</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container why">
+        <h2 class="heading text-center mb-3">Почему мне нравится<br>рисовать?</h2>
+        <div class="row text-center">
+
+            <div class="col-md-4 d-flex flex-column justify-content-end">
+                <div class="card">
+                    <img src="/static/img/fire.png" alt="photo">
+                    <div class="card-box">
+                        <p class="card-text pl-5 pr-5 mt-3">С помощью рисования я могу нарисовать все что угодно! это иногда даже плохо...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 d-flex flex-column justify-content-end">
+                <div class="card">
+                    <img src="/static/img/lol.png" alt="photo">
+                    <div class="card-box">
+                        <p class="card-text pl-5 pr-5 mt-3">В рисовании много разных стилей! найди свой</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 d-flex flex-column justify-content-end">
+                <div class="card">
+                    <img src="/static/img/blog-3.svg" alt="photo">
+                    <div class="card-box">
+                        <p class="card-text pl-5 pr-5 mt-3">я не знаю еще плюсы рисования.придумайте их сами!</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}
